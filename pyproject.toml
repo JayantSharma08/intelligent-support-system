@@ -1,0 +1,27 @@
+[project]
+name = "intelligent-support-system"
+version = "0.1.0"
+description = "An AI-powered support ticket processing system."
+requires-python = ">=3.9"  # Added for clarity and reproducibility
+dependencies = [
+    "fastapi[all]>=0.104.0",        # Bundles fastapi, uvicorn, python-multipart, etc.
+    "pandas>=2.1.0",
+    "numpy>=1.24.0",
+    "scikit-learn>=1.3.0",
+    "xgboost>=2.0.0",
+    "tensorflow-cpu>=2.15.0",      # CPU-only to save space
+    "faiss-cpu>=1.7.4",            # CPU-only FAISS for vector search
+    "sentence-transformers>=2.2.2",# For generating text embeddings
+    "mlflow>=2.8.0",
+    "joblib>=1.3.0",
+    "python-dotenv>=1.0.0",
+    "tf-keras>=2.20.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "jupyter>=1.0.0",
+    "black>=23.0.0",               # Code formatter
+    "ruff>=0.1.0",                 # Extremely fast linter and formatter
+]
